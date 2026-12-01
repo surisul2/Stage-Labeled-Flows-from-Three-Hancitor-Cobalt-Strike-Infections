@@ -68,14 +68,12 @@ Rule ID ranges: Case 1 `R1–R6`, `B0`, `X0`; Case 2 `R7–R12`, `B1`, `X1`; Cas
 
 ### `flow_labels.csv`
 
-[TODO: match the column names below to the actual header]
-
 | Column | Description |
 |---|---|
 | `case` | Case date |
-| `stage_id` | Numeric stage index (0 = Background/Other, 1–6 = S1–S6) |
+| `label_id` | Numeric label index (0 = Background/Other, 1–6 = S1–S6) |
 | `label` | Assigned label |
-| `pcap_path` | Path of the per-flow pcap produced by our split |
+| `file` | Path of the per-flow pcap produced by our split (e.g., `2021-06-01\0\00_background_other_stream0.pcap`) |
 | `sha256` | SHA-256 of the per-flow pcap (for verifying a reconstructed split) |
 | `src_ip`, `src_port`, `dst_ip`, `dst_port`, `proto` | Flow 5-tuple |
 | `first_ts`, `last_ts` | First and last packet timestamps (UTC) |
@@ -117,8 +115,12 @@ Counts are obtained by grouping `flow_labels.csv` by `case` and `label`, and mat
 
 ## License
 
-Labels and metadata in this repository: [TODO: e.g., CC BY 4.0].
-The original pcaps and IOC files are provided by Malware-Traffic-Analysis.net and are subject to its terms.
+Feel free to use the labels and metadata in this repository.
+If you use them, please cite our paper (see [Citation](#citation)).
+Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The original pcaps and IOC files belong to Malware-Traffic-Analysis.net
+and are not redistributed here.
 
 ## Citation
 
