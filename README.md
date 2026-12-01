@@ -2,7 +2,9 @@
 
 Labels and reproduction materials for the paper:
 
-> [TODO: final title], [TODO: authors], [TODO: journal, year].
+> Yeasul Kim and Hwankuk Kim, "IOC-Based Labeling and Multi-Level Characterization of Cyber Kill Chain Stages in Real Infection Traffic: A Hancitor-Cobalt Strike Case Study," *Computers, Materials & Continua*, 2026. https://doi.org/10.32604/cmc.2026.090949
+
+The article was published online (Online First) on 1 December 2026. The volume and issue number have not been assigned yet.
 
 This repository provides the flow-level stage labels, the IOC-based labeling rules, and the evaluation setup used in the paper. The original packet captures are **not** redistributed here; they are available from Malware-Traffic-Analysis.net (MTA) and can be matched to our labels with the identifiers below.
 
@@ -89,7 +91,7 @@ Rule ID ranges: Case 1 `R1–R6`, `B0`, `X0`; Case 2 `R7–R12`, `B1`, `X1`; Cas
 | `label` | Label (S1–S6, Background/Other) |
 | `flows` | Number of flows for the case and label |
 
-Counts are obtained by grouping `flow_labels.csv` by `case` and `label`, and match Table 3 of the paper.
+Counts are obtained by grouping `flow_labels.csv` by `case` and `label`, and match the number of flows per stage reported in Table 1 of the paper.
 
 ## Locating labeled flows in the original pcap
 
@@ -120,4 +122,20 @@ The original pcaps and IOC files are provided by Malware-Traffic-Analysis.net an
 
 ## Citation
 
-[TODO: BibTeX entry]
+If you use these labels or materials, please cite:
+
+> Kim Y, Kim H. IOC-Based Labeling and Multi-Level Characterization of Cyber Kill Chain Stages in Real Infection Traffic: A Hancitor-Cobalt Strike Case Study. Comput Mater Contin. 2026. doi:10.32604/cmc.2026.090949.
+
+```bibtex
+@article{kim2026ioc,
+  author  = {Kim, Yeasul and Kim, Hwankuk},
+  title   = {{IOC}-Based Labeling and Multi-Level Characterization of Cyber Kill Chain Stages in Real Infection Traffic: A {Hancitor-Cobalt Strike} Case Study},
+  journal = {Computers, Materials \& Continua},
+  year    = {2026},
+  doi     = {10.32604/cmc.2026.090949},
+  url     = {https://doi.org/10.32604/cmc.2026.090949},
+  note    = {Published online 1 December 2026}
+}
+```
+
+The volume, issue, and page numbers will be added once the article is assigned to an issue.
